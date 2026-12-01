@@ -1,0 +1,4 @@
+method,config,val_auc,test_auc,test_auc_sd,tpr_at_1pct_fpr,tpr_at_5pct_fpr
+Fly Bloom Filter,"chan-std; m=163840, s=6, 1% active, eps=0.3",0.7696,0.7619716907125073,0.0056416010549276965,0.484,0.5533333333333333
+PCA residual,chan-std; 230 components,0.8492020057306591,0.8466996827995498,,0.628,0.696
+Nearest-neighbour distance,chan-std; k=1,0.7215595579205895,0.7406873017497186,,0.354,0.432
